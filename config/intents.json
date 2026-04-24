@@ -1,0 +1,70 @@
+{
+  "intents": [
+    {
+      "name": "weather_lookup",
+      "description": "Need weather or forecast details for a place.",
+      "capabilities": ["weather"],
+      "examples": [
+        "What is the weather in Seattle?",
+        "Give me today's forecast for Austin."
+      ]
+    },
+    {
+      "name": "notes_lookup",
+      "description": "Need internal notes by topic, implementation tips, or reminders.",
+      "capabilities": ["notes"],
+      "examples": [
+        "Find notes about deployment reliability.",
+        "Show MCP notes."
+      ]
+    },
+    {
+      "name": "knowledge_search",
+      "description": "Need documentation search, references, or guidance snippets.",
+      "capabilities": ["docs"],
+      "examples": [
+        "Search docs for retries and timeout best practices.",
+        "Find architecture guide snippets."
+      ]
+    },
+    {
+      "name": "math_calculation",
+      "description": "Evaluate a mathematical expression or perform arithmetic.",
+      "capabilities": ["calculator"],
+      "examples": [
+        "Calculate 15 * 23 + 7.",
+        "What is 2 raised to the power of 10?",
+        "Compute 100 / 4 - 3."
+      ]
+    },
+    {
+      "name": "currency_conversion",
+      "description": "Convert an amount from one currency to another.",
+      "capabilities": ["currency"],
+      "examples": [
+        "Convert 500 USD to EUR.",
+        "How much is 1000 Japanese yen in dollars?",
+        "What is 200 GBP in CAD?"
+      ]
+    },
+    {
+      "name": "time_lookup",
+      "description": "Get the current time or local time for a city or timezone.",
+      "capabilities": ["timezone"],
+      "examples": [
+        "What time is it in Tokyo?",
+        "Current time in London.",
+        "What is the local time for PST?"
+      ]
+    },
+    {
+      "name": "combined_briefing",
+      "description": "Need combined information from weather, notes, and documentation in one response.",
+      "capabilities": ["weather", "notes", "docs"],
+      "examples": [
+        "Give me weather plus relevant deployment notes and docs.",
+        "Create a combined briefing with forecast and engineering guidance."
+      ]
+    }
+  ]
+}
